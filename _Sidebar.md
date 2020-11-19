@@ -1,1 +1,1 @@
-[Home](https://github.com/JoanStark/Grid-Placer-Tool/wiki)
+|[Enlish](https://github.com/JoanStark/Grid-Placer-Tool/wiki)
