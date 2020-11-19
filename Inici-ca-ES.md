@@ -1,0 +1,1 @@
+# Benvinguts a la wiki de la Grid-Placer-Tool!
