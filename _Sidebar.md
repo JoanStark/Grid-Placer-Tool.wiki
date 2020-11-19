@@ -1,1 +1,2 @@
-|[English](https://github.com/JoanStark/Grid-Placer-Tool/wiki)
+#Language
+> [English](https://github.com/JoanStark/Grid-Placer-Tool/wiki)
