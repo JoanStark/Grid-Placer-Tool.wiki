@@ -1,1 +1,1 @@
-# Bienvenido a la wiki
+# Bienvenidos a la wiki de Grid-Placer-Tool!
