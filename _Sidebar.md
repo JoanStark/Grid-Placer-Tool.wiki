@@ -5,6 +5,6 @@
 
 
 ### Script List
-> [Master Grid](https://github.com/JoanStark/Grid-Placer-Tool/wiki/Inici-ca-ES)
-> [Grid Placer](https://github.com/JoanStark/Grid-Placer-Tool/wiki/Inici-ca-ES)
+> [Master Grid](https://github.com/JoanStark/Grid-Placer-Tool/wiki/Inici-ca-ES) <br/>
+> [Grid Placer](https://github.com/JoanStark/Grid-Placer-Tool/wiki/Inici-ca-ES) <br/>
 > [Attach To Grid](https://github.com/JoanStark/Grid-Placer-Tool/wiki/Inici-ca-ES)
