@@ -3,6 +3,9 @@
 > [Español](https://github.com/JoanStark/Grid-Placer-Tool/wiki/home-es-ES) <br/>
 > [Català](https://github.com/JoanStark/Grid-Placer-Tool/wiki/Inici-ca-ES)<br/>
 
+### Basics
+> [Home](https://github.com/JoanStark/Grid-Placer-Tool/wiki) <br/>
+
 
 ### Script List
 > [Master Grid](https://github.com/JoanStark/Grid-Placer-Tool/wiki/Master-Grid-Script) <br/>
