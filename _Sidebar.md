@@ -1,1 +1,2 @@
-<a href="https://github.com/JustArchiNET/ArchiSteamFarm/wiki/Home"><img src="https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/us.png" alt="en-US"></a>
+<a href="https://github.com/JoanStark/Grid-Placer-Tool/wiki"></a>
+
